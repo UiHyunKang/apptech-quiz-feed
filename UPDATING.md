@@ -6,13 +6,17 @@
 
 ```json
 {
+  "date": "2026-12-15",
   "updated": "12/15 10시",
-  "items": [ { "id", "appName", "title", "question", "answer", "note", "package", "url", "updated" } ],
+  "items": [ { "id", "appName", "title", "question", "answer", "note", "package", "url", "updated", "date" } ],
   "events": [ { "id", "title", "desc", "code", "url", "package", "deadline", "memo" } ]
 }
 ```
 
 ## items (퀴즈)
+
+- **최상위 `date`와 모든 항목의 `date`를 오늘 날짜(KST, YYYY-MM-DD)로 넣는다.**
+  앱은 날짜가 오늘이 아닌 정답을 보여 주지 않는다. 날짜를 빠뜨리면 정답이 전부 안 보인다.
 
 - 대상 앱과 패키지
   - 캐시워크 돈버는퀴즈 `com.cashwalk.cashwalk`

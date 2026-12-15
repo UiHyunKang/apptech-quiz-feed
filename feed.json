@@ -1,4 +1,5 @@
 {
+  "date": "2026-12-15",
   "updated": "12/15 11시",
   "items": [
     {
@@ -10,7 +11,8 @@
       "note": "교차 확인: 아주경제·CBC뉴스·위키트리(12/15), 비건뉴스(12/14)",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.ajunews.com/view/20261215061716587",
-      "updated": "12/15 09시"
+      "updated": "12/15 09시",
+      "date": "2026-12-15"
     },
     {
       "id": "cashwalk-2026-12-15-2",
@@ -21,7 +23,8 @@
       "note": "교차 확인: 아주경제(12/15), 비건뉴스(12/14), CBC뉴스·위키트리(12/15). 빈칸이 다른 문제면 답도 달라요",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.ajunews.com/view/20261215061844588",
-      "updated": "12/15 09시"
+      "updated": "12/15 09시",
+      "date": "2026-12-15"
     },
     {
       "id": "kakaopay-2026-12-15",
@@ -32,7 +35,8 @@
       "note": "출처가 하나뿐이라 확인될 때까지 비워 뒀어요",
       "package": "com.kakaopay.app",
       "url": "https://www.kakaopay.com",
-      "updated": "12/15 10시"
+      "updated": "12/15 10시",
+      "date": "2026-12-15"
     },
     {
       "id": "toss-2026-12-15",
@@ -43,7 +47,8 @@
       "note": "확인되는 대로 자동으로 채워져요",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/15 10시"
+      "updated": "12/15 10시",
+      "date": "2026-12-15"
     },
     {
       "id": "okcashbag-2026-12-15",
@@ -54,7 +59,8 @@
       "note": "확인되는 대로 자동으로 채워져요",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/15 10시"
+      "updated": "12/15 10시",
+      "date": "2026-12-15"
     }
   ],
   "events": [
@@ -66,7 +72,7 @@
       "url": "https://toss.im",
       "package": "viva.republica.toss",
       "deadline": "",
-      "memo": "추천인 코드는 아직 비어 있어요."
+      "memo": ""
     },
     {
       "id": "event-cashwalk-invite",
