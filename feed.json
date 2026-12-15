@@ -1,0 +1,112 @@
+{
+  "updated": "12/15 10시",
+  "items": [
+    {
+      "id": "cashwalk-2026-12-15-1",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 · 다이소 달팽이크림",
+      "question": "다이소에서 화제가 된 달팽이크림 관련 문제",
+      "answer": "자민경",
+      "note": "사람마다 문제가 다를 수 있어요. 출처: 위키트리 12/15 08:56",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.wikitree.co.kr/articles/1183281",
+      "updated": "12/15 09시"
+    },
+    {
+      "id": "cashwalk-2026-12-15-2",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 · 샐러드 구미",
+      "question": "샐러드 구미 제품 문제 (빈칸 여러 개, 문제에 맞는 것 고르기)",
+      "answer": "90 / 원료 / 야채 / 물엿",
+      "note": "문제에 따라 정답 중 하나만 맞아요. 출처: 위키트리 12/15 08:56",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.wikitree.co.kr/articles/1183281",
+      "updated": "12/15 09시"
+    },
+    {
+      "id": "kakaopay-2026-12-15",
+      "appName": "카카오페이",
+      "title": "퀴즈타임 · GS25",
+      "question": "GS25에서 카카오페이로 결제하면 '복심이의 딸기OO' 30% 할인",
+      "answer": "샌드",
+      "note": "출처: 위키트리 12/15 10:03",
+      "package": "com.kakaopay.app",
+      "url": "https://www.wikitree.co.kr/articles/1183313",
+      "updated": "12/15 10시"
+    },
+    {
+      "id": "toss-2026-12-15",
+      "appName": "토스",
+      "title": "행운퀴즈",
+      "question": "오늘 정답을 아직 확인하지 못했어요",
+      "answer": "",
+      "note": "확인되는 대로 자동으로 채워져요",
+      "package": "viva.republica.toss",
+      "url": "https://toss.im",
+      "updated": "12/15 10시"
+    },
+    {
+      "id": "okcashbag-2026-12-15",
+      "appName": "OK캐쉬백",
+      "title": "오퀴즈",
+      "question": "오늘 정답을 아직 확인하지 못했어요",
+      "answer": "",
+      "note": "확인되는 대로 자동으로 채워져요",
+      "package": "com.skmc.okcashbag.home_google",
+      "url": "https://www.okcashbag.com",
+      "updated": "12/15 10시"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-toss-invite",
+      "title": "토스 친구 초대",
+      "desc": "친구가 내 초대 링크로 가입하면 둘 다 리워드를 받아요. 보상은 토스 앱 '친구 초대'에서 확인하세요.",
+      "code": "",
+      "url": "https://toss.im",
+      "package": "viva.republica.toss",
+      "deadline": "",
+      "memo": "추천인 코드는 아직 비어 있어요."
+    },
+    {
+      "id": "event-cashwalk-invite",
+      "title": "캐시워크 친구 초대",
+      "desc": "친구 10명을 초대할 때마다 2,000캐시 (2026년 9월 기준). 현재 조건은 앱 초대 화면에서 확인하세요.",
+      "code": "",
+      "url": "https://cashwalk.com",
+      "package": "com.cashwalk.cashwalk",
+      "deadline": "",
+      "memo": "출처: rewardofferwall.kr 앱테크 친구 초대 보상 비교"
+    },
+    {
+      "id": "event-donidwaeji-invite",
+      "title": "돈이돼지 친구 초대",
+      "desc": "초대한 사람·초대받은 사람 모두 1,000원, 초대 한도 없음 (2026년 9월 기준).",
+      "code": "",
+      "url": "https://play.google.com/store/search?q=%EB%8F%88%EC%9D%B4%EB%8F%BC%EC%A7%80&c=apps",
+      "package": "",
+      "deadline": "",
+      "memo": "출처: rewardofferwall.kr 앱테크 친구 초대 보상 비교"
+    },
+    {
+      "id": "event-geumttukttak-invite",
+      "title": "금뚝딱 친구 초대",
+      "desc": "초대하면 2,000은화 + 친구가 캔 금의 일부, 초대받은 사람 1,000은화 (2026년 9월 기준).",
+      "code": "",
+      "url": "https://play.google.com/store/search?q=%EA%B8%88%EB%9A%9D%EB%94%B1&c=apps",
+      "package": "",
+      "deadline": "",
+      "memo": "출처: rewardofferwall.kr 앱테크 친구 초대 보상 비교"
+    },
+    {
+      "id": "event-panelpower-invite",
+      "title": "패널파워 친구 초대",
+      "desc": "초대한 사람 1,000원, 초대받은 사람 500원 (월마다 바뀔 수 있음, 2026년 9월 기준). 1인 1아이디 원칙.",
+      "code": "",
+      "url": "https://play.google.com/store/search?q=%ED%8C%A8%EB%84%90%ED%8C%8C%EC%9B%8C&c=apps",
+      "package": "",
+      "deadline": "",
+      "memo": "출처: rewardofferwall.kr 앱테크 친구 초대 보상 비교"
+    }
+  ]
+}
