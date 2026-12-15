@@ -1,37 +1,37 @@
 {
-  "updated": "12/15 10시",
+  "updated": "12/15 11시",
   "items": [
     {
       "id": "cashwalk-2026-12-15-1",
       "appName": "캐시워크",
       "title": "돈버는퀴즈 · 다이소 달팽이크림",
-      "question": "다이소에서 화제가 된 달팽이크림 관련 문제",
+      "question": "다이소 달팽이크림, ○○○ 달팽이크림 단돈 5,000원. 이 크림의 브랜드 이름은?",
       "answer": "자민경",
-      "note": "사람마다 문제가 다를 수 있어요. 출처: 위키트리 12/15 08:56",
+      "note": "교차 확인: 아주경제·CBC뉴스·위키트리(12/15), 비건뉴스(12/14)",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://www.wikitree.co.kr/articles/1183281",
+      "url": "https://www.ajunews.com/view/20261215061716587",
       "updated": "12/15 09시"
     },
     {
       "id": "cashwalk-2026-12-15-2",
       "appName": "캐시워크",
       "title": "돈버는퀴즈 · 샐러드 구미",
-      "question": "샐러드 구미 제품 문제 (빈칸 여러 개, 문제에 맞는 것 고르기)",
-      "answer": "90 / 원료 / 야채 / 물엿",
-      "note": "문제에 따라 정답 중 하나만 맞아요. 출처: 위키트리 12/15 08:56",
+      "question": "소휘 샐러드 구미, '핵심원료 OO%' 빈칸에 들어갈 숫자",
+      "answer": "90",
+      "note": "교차 확인: 아주경제(12/15), 비건뉴스(12/14), CBC뉴스·위키트리(12/15). 빈칸이 다른 문제면 답도 달라요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://www.wikitree.co.kr/articles/1183281",
+      "url": "https://www.ajunews.com/view/20261215061844588",
       "updated": "12/15 09시"
     },
     {
       "id": "kakaopay-2026-12-15",
       "appName": "카카오페이",
-      "title": "퀴즈타임 · GS25",
-      "question": "GS25에서 카카오페이로 결제하면 '복심이의 딸기OO' 30% 할인",
-      "answer": "샌드",
-      "note": "출처: 위키트리 12/15 10:03",
+      "title": "퀴즈타임",
+      "question": "오늘 정답을 아직 확인하지 못했어요",
+      "answer": "",
+      "note": "출처가 하나뿐이라 확인될 때까지 비워 뒀어요",
       "package": "com.kakaopay.app",
-      "url": "https://www.wikitree.co.kr/articles/1183313",
+      "url": "https://www.kakaopay.com",
       "updated": "12/15 10시"
     },
     {
