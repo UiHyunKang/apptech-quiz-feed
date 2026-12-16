@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "12/16 10시",
+  "updated": "12/16 18시",
   "items": [
     {
       "id": "cashwalk-2026-12-16-1",
@@ -11,7 +11,7 @@
       "note": "교차 확인: CBC뉴스(12/16 08:40)·위키트리(12/16 09:02). 문제 문구는 12/15 기사 기준",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636380",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -23,7 +23,7 @@
       "note": "교차 확인: CBC뉴스(12/16 08:40)·위키트리(12/16 09:02) 정답 90·원료·야채·물엿, 빈칸 위치는 게임톡(12/14) 문제 전문. 내 문제의 빈칸 위치를 꼭 확인하세요",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636380",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -35,7 +35,7 @@
       "note": "교차 확인: CBC뉴스(12/16 08:40)·위키트리(12/16 09:02) 정답 90·원료·야채·물엿, 빈칸 위치는 게임톡(12/14) 문제 전문. 내 문제의 빈칸 위치를 꼭 확인하세요",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636380",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -47,7 +47,7 @@
       "note": "교차 확인: CBC뉴스(12/16 08:40)·위키트리(12/16 09:02) 정답 90·원료·야채·물엿, 빈칸 위치는 게임톡(12/14) 문제 전문. 내 문제의 빈칸 위치를 꼭 확인하세요",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.wikitree.co.kr/articles/1183617",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -59,7 +59,7 @@
       "note": "교차 확인: CBC뉴스(12/16 08:40)·위키트리(12/16 09:02) 정답 90·원료·야채·물엿, 빈칸 위치는 게임톡(12/14) 문제 전문. 내 문제의 빈칸 위치를 꼭 확인하세요",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.wikitree.co.kr/articles/1183617",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -71,31 +71,43 @@
       "note": "교차 확인: 위키트리(12/16 09:18)·게임톡(12/16 09:23). 같은 이벤트의 다른 문제(정답 2300·카라멜)는 문제 문구를 확인하지 못해 넣지 않았어요. 토스 행운퀴즈는 사람마다 문제가 달라요",
       "package": "viva.republica.toss",
       "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114055",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
-      "id": "kakaopay-2026-12-16",
+      "id": "kakaopay-2026-12-16-1",
       "appName": "카카오페이",
-      "title": "퀴즈타임",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/16) 자 기사가 1곳(게임톡)뿐이라 교차 확인이 안 돼 비워 뒀어요",
+      "title": "퀴즈타임 · 올해 옷을 이만큼 샀다고?",
+      "question": "올해 연말 결산에서 1년 동안 옷을 가장 많이 구매한 사람은 총 OOOOO벌을 샀다고 해요 (숫자 다섯 자리)",
+      "answer": "46108",
+      "note": "교차 확인: 게임톡(12/16 10:05)·비건뉴스(12/16 15:16). 쉼표 없이 숫자 다섯 자리로 입력",
       "package": "com.kakaopay.app",
-      "url": "https://www.kakaopay.com",
-      "updated": "12/16 10시",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114057",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
       "id": "shinhan-2026-12-16-1",
       "appName": "신한 쏠",
       "title": "쏠야구 퀴즈",
-      "question": "KBO 골든글러브를 통산 10차례 받은 선수는?",
+      "question": "KBO 골든글러브를 통산 10회 수상해 역대 최다 수상 공동 1위에 올라 있는 선수는?",
       "answer": "이승엽",
-      "note": "교차 확인: 비건뉴스(12/16 08:20)·위키트리(12/16 10:04). 퀴즈팡팡·출석퀴즈는 오늘 자 기사가 1곳 이하라 비워 뒀어요",
+      "note": "교차 확인: 비건뉴스(12/16 08:20)·잡포스트(12/16 10:48)·위키트리(12/16 10:04). 출석퀴즈는 오늘 자 기사가 1곳(비건뉴스)뿐이라 비워 뒀어요",
       "package": "com.shinhan.sbanking",
       "url": "https://www.vegannews.co.kr/news/article.html?no=423241",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "shinhan-2026-12-16-2",
+      "appName": "신한 쏠",
+      "title": "퀴즈팡팡 · 메가MGC커피",
+      "question": "메가MGC커피에서 신한 슈퍼SOL/SOL페이로 결제 시, 포인트 적립을 받으려면 최소 얼마 이상 결제해야 할까요?",
+      "answer": "1,000원",
+      "note": "교차 확인: 잡포스트(12/16 10:48)·비건뉴스(12/16 16:15)·위키트리(12/16 10:04)",
+      "package": "com.shinhan.sbanking",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245520",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     },
     {
@@ -107,7 +119,7 @@
       "note": "오늘(12/16) 자 기사를 찾지 못해 비워 뒀어요",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/16 10시",
+      "updated": "12/16 18시",
       "date": "2026-12-16"
     }
   ],
