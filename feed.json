@@ -1,78 +1,66 @@
 {
-  "date": "2026-12-18",
-  "updated": "12/18 10시",
+  "date": "2026-12-19",
+  "updated": "12/19 18시",
   "items": [
     {
-      "id": "cashwalk-2026-12-18",
+      "id": "cashwalk-2026-12-19",
       "appName": "캐시워크",
-      "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/18) 자로 문제까지 적은 기사가 아주경제(06:13, KB국민인증서 '본인확인') 1곳뿐이라 비워 뒀어요. CBC뉴스(08:40)는 문제 없이 정답만 나열해 교차 확인으로 쓰지 않았어요",
+      "title": "돈버는퀴즈 · KB국민인증서",
+      "question": "KB스타뱅킹을 포함한 다양한 제휴처에서 회원가입 등 본인임을 인증할 때 KB국민인증서로 ㅇㅇㅇㅇ을 할 수 있습니다. ㅇㅇㅇㅇ에 들어갈 말은? (힌트: ㅂㅇㅎㅇ)",
+      "answer": "본인확인",
+      "note": "교차 확인: 위키트리(12/19 11:42, 문제 전문)·CBC뉴스(12/19 09:15, KB국민인증서 퀴즈 정답). 다른 캐시워크 문제는 출처 2곳이 맞지 않아 넣지 않았어요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
+      "url": "https://www.wikitree.co.kr/articles/1184613",
+      "updated": "12/19 18시",
+      "date": "2026-12-19"
     },
     {
-      "id": "toss-2026-12-18",
+      "id": "toss-2026-12-19",
       "appName": "토스",
       "title": "행운퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/18) 자 언론 기사를 찾지 못해 비워 뒀어요",
+      "note": "오늘(12/19) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 12/19 기사는 2024·2025년 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
+      "updated": "12/19 18시",
+      "date": "2026-12-19"
     },
     {
-      "id": "kakaopay-2026-12-18",
+      "id": "kakaopay-2026-12-19",
       "appName": "카카오페이",
-      "title": "퀴즈타임",
+      "title": "퀴즈타임 · 유니클로",
+      "question": "따뜻한 선물을 특별 가격에? 일상을 더욱 특별하게 만드는 OOO (빈칸 세 글자)",
+      "answer": "스웨터",
+      "note": "교차 확인: 게임톡(12/19 10:19)·비건뉴스(12/19 18:08)",
+      "package": "com.kakaopay.app",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114169",
+      "updated": "12/19 18시",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "shinhan-2026-12-19",
+      "appName": "신한 쏠",
+      "title": "쏠퀴즈 · 퀴즈팡팡 · 출석퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/18) 자 언론 기사를 찾지 못해 비워 뒀어요",
-      "package": "com.kakaopay.app",
-      "url": "https://www.kakaopay.com",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "shinhan-2026-12-18-1",
-      "appName": "신한 쏠",
-      "title": "쏠퀴즈 · 쏠야구",
-      "question": "일본 프로야구 NPB 구단 중 돔구장이 아닌 야외 구장을 홈구장으로 사용하는 팀은?",
-      "answer": "한신 타이거즈",
-      "note": "교차 확인: bnt뉴스(12/18 00:01)·비건뉴스(12/18 08:11). 출석퀴즈는 오늘 자 기사가 없어 넣지 않았어요",
+      "note": "오늘(12/19) 자 기사가 비건뉴스 1곳뿐이라 비워 뒀어요 (쏠퀴즈·퀴즈팡팡·출석퀴즈 모두)",
       "package": "com.shinhan.sbanking",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=424640",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
+      "url": "https://www.shinhan.com",
+      "updated": "12/19 18시",
+      "date": "2026-12-19"
     },
     {
-      "id": "shinhan-2026-12-18-2",
-      "appName": "신한 쏠",
-      "title": "퀴즈팡팡 · 네이버스토어",
-      "question": "신한 SOL페이 앱테크 쇼핑으로 네이버스토어를 이용할 때 주어지는 추가 혜택은 무엇일까요?",
-      "answer": "결제금액의 1% 포인트 적립",
-      "note": "교차 확인: 비건뉴스(12/18 08:11)·bnt뉴스(12/18 00:01)",
-      "package": "com.shinhan.sbanking",
-      "url": "https://www.bntnews.co.kr/article/view/bnt202612170275",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "okcashbag-2026-12-18",
+      "id": "okcashbag-2026-12-19",
       "appName": "OK캐쉬백",
       "title": "오퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/18) 자 언론 기사를 찾지 못해 비워 뒀어요",
+      "note": "오늘(12/19) 자 언론 기사를 2곳 이상 확인하지 못해 비워 뒀어요",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/18 10시",
-      "date": "2026-12-18"
+      "updated": "12/19 18시",
+      "date": "2026-12-19"
     }
   ],
   "events": [
