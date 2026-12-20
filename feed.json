@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-19",
-  "updated": "12/19 18시",
+  "date": "2026-12-20",
+  "updated": "12/20 10시",
   "items": [
     {
-      "id": "cashwalk-2026-12-19",
+      "id": "cashwalk-2026-12-20",
       "appName": "캐시워크",
       "title": "돈버는퀴즈 · KB국민인증서",
-      "question": "KB스타뱅킹을 포함한 다양한 제휴처에서 회원가입 등 본인임을 인증할 때 KB국민인증서로 ㅇㅇㅇㅇ을 할 수 있습니다. ㅇㅇㅇㅇ에 들어갈 말은? (힌트: ㅂㅇㅎㅇ)",
+      "question": "KB스타뱅킹을 포함한 다양한 제휴처에서 회원가입 등 본인임을 인증할 때 KB국민인증서로 ㅇㅇㅇㅇ을 할 수 있습니다. ㅇㅇㅇㅇ에 들어갈 말은?",
       "answer": "본인확인",
-      "note": "교차 확인: 위키트리(12/19 11:42, 문제 전문)·CBC뉴스(12/19 09:15, KB국민인증서 퀴즈 정답). 다른 캐시워크 문제는 출처 2곳이 맞지 않아 넣지 않았어요",
+      "note": "교차 확인: 위키트리(12/20 10:22, 오늘 자 정답 목록)·CBC뉴스(12/19 09:15) — 문제 전문은 아주경제(12/18) 기사 기준. 다른 캐시워크 문제는 출처 2곳이 맞지 않거나 문제를 특정할 수 없어 넣지 않았어요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://www.wikitree.co.kr/articles/1184613",
-      "updated": "12/19 18시",
-      "date": "2026-12-19"
+      "url": "https://www.wikitree.co.kr/articles/1184757",
+      "updated": "12/20 10시",
+      "date": "2026-12-20"
     },
     {
-      "id": "toss-2026-12-19",
+      "id": "toss-2026-12-20",
       "appName": "토스",
       "title": "행운퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/19) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 12/19 기사는 2024·2025년 기사였어요)",
+      "note": "오늘(12/20) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 12/20 기사는 2024·2025년 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/19 18시",
-      "date": "2026-12-19"
+      "updated": "12/20 10시",
+      "date": "2026-12-20"
     },
     {
-      "id": "kakaopay-2026-12-19",
+      "id": "kakaopay-2026-12-20",
       "appName": "카카오페이",
-      "title": "퀴즈타임 · 유니클로",
-      "question": "따뜻한 선물을 특별 가격에? 일상을 더욱 특별하게 만드는 OOO (빈칸 세 글자)",
-      "answer": "스웨터",
-      "note": "교차 확인: 게임톡(12/19 10:19)·비건뉴스(12/19 18:08)",
+      "title": "퀴즈타임",
+      "question": "오늘 정답을 아직 확인하지 못했어요",
+      "answer": "",
+      "note": "오늘(12/20) 자 카카오페이 퀴즈타임 기사를 찾지 못해 비워 뒀어요",
       "package": "com.kakaopay.app",
-      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114169",
-      "updated": "12/19 18시",
-      "date": "2026-12-19"
+      "url": "https://www.kakaopay.com",
+      "updated": "12/20 10시",
+      "date": "2026-12-20"
     },
     {
-      "id": "shinhan-2026-12-19",
+      "id": "shinhan-2026-12-20",
       "appName": "신한 쏠",
       "title": "쏠퀴즈 · 퀴즈팡팡 · 출석퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/19) 자 기사가 비건뉴스 1곳뿐이라 비워 뒀어요 (쏠퀴즈·퀴즈팡팡·출석퀴즈 모두)",
+      "note": "오늘(12/20) 자 기사가 비건뉴스 1곳뿐이라 비워 뒀어요 (쏠야구·퀴즈팡팡·출석퀴즈 모두)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.shinhan.com",
-      "updated": "12/19 18시",
-      "date": "2026-12-19"
+      "updated": "12/20 10시",
+      "date": "2026-12-20"
     },
     {
-      "id": "okcashbag-2026-12-19",
+      "id": "okcashbag-2026-12-20",
       "appName": "OK캐쉬백",
       "title": "오퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/19) 자 언론 기사를 2곳 이상 확인하지 못해 비워 뒀어요",
+      "note": "오늘(12/20) 자 언론 기사를 2곳 이상 확인하지 못해 비워 뒀어요 (검색된 12/20 기사는 2024년 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/19 18시",
-      "date": "2026-12-19"
+      "updated": "12/20 10시",
+      "date": "2026-12-20"
     }
   ],
   "events": [
