@@ -1,17 +1,29 @@
 {
   "date": "2026-12-21",
-  "updated": "12/21 10시",
+  "updated": "12/21 18시",
   "items": [
     {
-      "id": "cashwalk-2026-12-21",
+      "id": "cashwalk-2026-12-21-1",
       "appName": "캐시워크",
       "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/21) 자 기사 중 직접 열어 확인한 건 CBC뉴스(08:40) 1곳뿐이고, 문제 문장 없이 정답만 있어서 비워 뒀어요 (비즈월드·한스경제 기사는 열리지 않아 확인하지 못했어요)",
+      "question": "금융인증서 혜택라운지 '금융인증서 OOOO 감사 이벤트'에서 OOOO에 들어갈 말은? (초성힌트: ㅇㅁㅇㅅ)",
+      "answer": "연말연시",
+      "note": "교차 확인: 톱스타뉴스(12/21 10:51)·중앙이코노미뉴스(12/21 11:15). 같은 이벤트의 다른 문제(초성 ㄱㅇㅇㅈㅅ 등)는 정답이 다르니 초성을 꼭 확인하세요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/21 10시",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305821",
+      "updated": "12/21 18시",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "cashwalk-2026-12-21-2",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈",
+      "question": "픽스 차량용 방향제: '송풍구 자연 순환 기반의 OOOOO 기술로 최적의 발향 효율을 구현' OOOOO는? (초성힌트: ㅇㅇㅍㄹㅇ)",
+      "answer": "에어플로어",
+      "note": "교차 확인: 톱스타뉴스(12/21 10:51)·중앙이코노미뉴스(12/21 11:15)·비건뉴스(12/21 18:08). 같은 방향제의 다른 문제(발향 소재·본체 소재 등)는 정답이 달라요",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572494",
+      "updated": "12/21 18시",
       "date": "2026-12-21"
     },
     {
@@ -20,22 +32,22 @@
       "title": "행운퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/21) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 12/21 기사는 이전 연도 기사였어요)",
+      "note": "오늘(2026-12-21) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 12/21 기사는 이전 연도 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/21 10시",
+      "updated": "12/21 18시",
       "date": "2026-12-21"
     },
     {
       "id": "kakaopay-2026-12-21",
       "appName": "카카오페이",
       "title": "퀴즈타임",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/21) 자 카카오페이 퀴즈타임 기사를 찾지 못해 비워 뒀어요",
+      "question": "샌즈 리조트 마카오에서 카카오페이로 결제하고 최대 □□□ MOP 즉시할인 받아요",
+      "answer": "100",
+      "note": "교차 확인: 위키트리(12/21 11:19)·게임톡(12/21 11:24)",
       "package": "com.kakaopay.app",
-      "url": "https://www.kakaopay.com",
-      "updated": "12/21 10시",
+      "url": "https://www.wikitree.co.kr/articles/1184994",
+      "updated": "12/21 18시",
       "date": "2026-12-21"
     },
     {
@@ -47,7 +59,7 @@
       "note": "오늘(12/21) 자 기사가 비건뉴스(10:09) 1곳뿐이라 비워 뒀어요 (다른 매체의 오늘 자 기사를 찾지 못했어요)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.shinhan.com",
-      "updated": "12/21 10시",
+      "updated": "12/21 18시",
       "date": "2026-12-21"
     },
     {
@@ -56,10 +68,10 @@
       "title": "오퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(12/21) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 기사는 이전 연도 기사였어요)",
+      "note": "오늘(2026-12-21) 자 언론 기사를 찾지 못해 비워 뒀어요 (검색된 21일 기사는 2024년 등 이전 연도 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/21 10시",
+      "updated": "12/21 18시",
       "date": "2026-12-21"
     }
   ],
