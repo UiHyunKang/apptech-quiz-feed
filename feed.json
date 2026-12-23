@@ -1,17 +1,29 @@
 {
   "date": "2026-12-23",
-  "updated": "12/23 10시",
+  "updated": "12/23 18시",
   "items": [
     {
-      "id": "cashwalk-2026-12-23",
+      "id": "cashwalk-2026-12-23-1",
       "appName": "캐시워크",
-      "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/23) 자 기사는 CBC뉴스(08:40) 1곳만 확인됐고 문제 문장도 없어 비워 뒀어요",
+      "title": "돈버는퀴즈 (키토선생 저당 땅콩버터)",
+      "question": "리얼마이즈 땅콩버터: \"건강과 OOOO 꽉 채운 땅콩버터를 만나보세요!\" 빈칸 (초성 ㅇㅇㄲㅈ)",
+      "answer": "영양까지",
+      "note": "교차 확인: 톱스타뉴스(12/23 12:13)·비건뉴스(12/23 11:10)·bnt뉴스(12/23 11:00). 오전 11시 문제이며 bnt뉴스는 '종료된' 퀴즈로 표시해 지금은 끝났을 수 있어요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/23 10시",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307657",
+      "updated": "12/23 18시",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "cashwalk-2026-12-23-2",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (뷰카 오브제칫솔)",
+      "question": "양치컵을 함께 증정하는 뷰카 오브제칫솔 특가 상품의 칫솔 구성 수량은?",
+      "answer": "18",
+      "note": "교차 확인: 비건뉴스(12/23 16:11)·bnt뉴스(12/23 11:00)",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=428573",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -23,7 +35,7 @@
       "note": "오늘(2026-12-23) 자 기사를 찾지 못해 비워 뒀어요 (검색된 23일 기사는 이전 연도 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -32,10 +44,10 @@
       "title": "퀴즈타임",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(2026-12-23) 자 기사를 찾지 못해 비워 뒀어요",
+      "note": "오늘(12/23) 자 기사는 비건뉴스 1곳만 열람됐고 문제 문장도 없어 비워 뒀어요 (게임톡 기사는 열리지 않았어요)",
       "package": "com.kakaopay.app",
       "url": "https://www.kakaopay.com",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -47,7 +59,7 @@
       "note": "오늘(2026-12-23) 자 기사를 찾지 못해 비워 뒀어요 (검색된 23일 기사는 이전 연도 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -59,7 +71,7 @@
       "note": "교차 확인: 위키트리(12/23 00:55)·비건뉴스(12/23 09:46)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1185552",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -71,7 +83,7 @@
       "note": "교차 확인: 위키트리(12/23 00:55)·비건뉴스(12/23 09:46)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.vegannews.co.kr/news/article.html?no=428340",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     },
     {
@@ -83,7 +95,7 @@
       "note": "교차 확인: 위키트리(12/23 08:23)·비건뉴스(12/23 09:46)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1185589",
-      "updated": "12/23 10시",
+      "updated": "12/23 18시",
       "date": "2026-12-23"
     }
   ],
