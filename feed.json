@@ -1,17 +1,17 @@
 {
   "date": "2026-12-25",
-  "updated": "12/25 10시",
+  "updated": "12/25 18시",
   "items": [
     {
       "id": "cashwalk-2026-12-25",
       "appName": "캐시워크",
       "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(12/25) 자 기사는 CBC뉴스(12/25 09:10) 1곳뿐이라 비워 뒀어요 (소휘 샐러드 구미·에이닷올 문항, 문제 원문 없음)",
+      "question": "키토선생 리얼마이즈 알룰로스 소개 문구의 빈칸 'OOO O'(초성 ㄱㄱㅎㄷ)에 들어갈 말은?",
+      "answer": "건강한당",
+      "note": "교차 확인: bnt뉴스(12/25 11:00)·위키트리(12/25 11:14)·비건뉴스(12/25 12:03). 오전 11시 회차 키토선생 문항만 넣었어요",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/25 10시",
+      "url": "https://www.wikitree.co.kr/articles/1186359",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
@@ -20,22 +20,22 @@
       "title": "행운퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(2026-12-25) 자 행운퀴즈 기사를 아직 찾지 못해 비워 뒀어요 (검색된 25일 기사는 이전 연도 기사였어요)",
+      "note": "오늘(2026-12-25) 자 행운퀴즈 기사를 찾지 못해 비워 뒀어요 (검색된 25일 기사는 이전 연도 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/25 10시",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
       "id": "kakaopay-2026-12-25",
       "appName": "카카오페이",
       "title": "퀴즈타임",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(2026-12-25) 자 퀴즈타임 기사를 아직 찾지 못해 비워 뒀어요",
+      "question": "찹쌀떡 공유하면 포인트도 받고, OOOOO도 받을 수 있어요",
+      "answer": "금융워크북",
+      "note": "교차 확인: 게임톡(12/25 10:40)·위키트리(12/25 12:47)·비건뉴스(12/25 12:03)",
       "package": "com.kakaopay.app",
-      "url": "https://www.kakaopay.com",
-      "updated": "12/25 10시",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114309",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
@@ -44,10 +44,10 @@
       "title": "오퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(2026-12-25) 자 오퀴즈 기사를 찾지 못해 비워 뒀어요 (검색된 25일 기사는 2023·2024년 기사였어요)",
+      "note": "오늘(2026-12-25) 자 오퀴즈 기사를 찾지 못해 비워 뒀어요 (검색된 25일 기사는 이전 연도 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/25 10시",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
@@ -56,10 +56,10 @@
       "title": "쏠퀴즈 (쏠야구)",
       "question": "크리스마스가 포함된 KBO리그 비활동기간에 야구규약상 금지되는 활동은 무엇일까요?",
       "answer": "구단 주도 합동훈련",
-      "note": "교차 확인: bnt뉴스(12/25 00:01)·위키트리(12/25 00:33)·비건뉴스(12/25 08:08). 문제 문장은 bnt뉴스 기준",
+      "note": "교차 확인: bnt뉴스(12/25 00:01)·비건뉴스(12/25 08:08). 문제 문장은 bnt뉴스 기준",
       "package": "com.shinhan.sbanking",
       "url": "https://www.bntnews.co.kr/article/view/bnt202612240347",
-      "updated": "12/25 10시",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
@@ -68,22 +68,22 @@
       "title": "쏠페이 퀴즈팡팡",
       "question": "신한카드 빅데이터연구소의 빵집 트렌드 분석에서 '원정형 빵집'과 대비되는 빵집 유형은?",
       "answer": "단골형 빵집",
-      "note": "교차 확인: bnt뉴스(12/25 00:01)·위키트리(12/25 00:33)·비건뉴스(12/25 08:08). 문제 내용은 비건뉴스 요약 기준(원문 미공개)",
+      "note": "교차 확인: bnt뉴스(12/25 00:01)·비건뉴스(12/25 08:08). 문제 내용은 비건뉴스 요약 기준(원문 미공개)",
       "package": "com.shinhan.sbanking",
       "url": "https://vegannews.co.kr/news/article.html?no=429793",
-      "updated": "12/25 10시",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     },
     {
       "id": "shinhan-2026-12-25-3",
       "appName": "신한 쏠",
       "title": "슈퍼SOL 출석퀴즈 (OX)",
-      "question": "신한 슈퍼SOL의 'AI PB'를 통해 투자 관련 궁금증을 대화형으로 물어볼 수 있다 (O/X)",
-      "answer": "O",
-      "note": "교차 확인: 위키트리(12/25 09:22)·비건뉴스(12/25 10:02)",
+      "question": "오늘 정답을 아직 확인하지 못했어요",
+      "answer": "",
+      "note": "18시 재확인 때 오늘 자 출처 2곳을 다시 읽지 못해 비워 뒀어요",
       "package": "com.shinhan.sbanking",
-      "url": "https://www.wikitree.co.kr/articles/1186319",
-      "updated": "12/25 10시",
+      "url": "https://www.shinhan.com",
+      "updated": "12/25 18시",
       "date": "2026-12-25"
     }
   ],
