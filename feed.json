@@ -1,17 +1,17 @@
 {
   "date": "2026-12-26",
-  "updated": "12/26 10시",
+  "updated": "12/26 18시",
   "items": [
     {
       "id": "cashwalk-2026-12-26",
       "appName": "캐시워크",
       "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(2026-12-26) 자 기사가 CBC뉴스 1곳뿐이고 문제 문장이 없어 비워 뒀어요",
+      "question": "캐치테이블 첫 예약 1만 원 할인 이벤트: 포인트를 받기 위한 코드는? (초성 ㅊㅇㅇㅋㅊ)",
+      "answer": "첫예약캐치",
+      "note": "교차 확인: 위키트리(12/26 11:59)·비건뉴스(12/26 12:06)",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/26 10시",
+      "url": "https://www.wikitree.co.kr/articles/1186528",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
@@ -23,7 +23,7 @@
       "note": "오늘(2026-12-26) 자 행운퀴즈 기사를 찾지 못해 비워 뒀어요 (검색된 26일 기사는 이전 연도 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/26 10시",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
@@ -35,7 +35,7 @@
       "note": "오늘(2026-12-26) 자 퀴즈타임 기사를 찾지 못해 비워 뒀어요 (검색된 26일 기사는 이전 연도 기사였어요)",
       "package": "com.kakaopay.app",
       "url": "https://www.kakaopay.com",
-      "updated": "12/26 10시",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
@@ -47,7 +47,7 @@
       "note": "오늘(2026-12-26) 자 오퀴즈 기사를 찾지 못해 비워 뒀어요 (검색된 26일 기사는 이전 연도 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/26 10시",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
@@ -56,10 +56,10 @@
       "title": "쏠퀴즈 (쏠야구)",
       "question": "2026년 12월 KT 위즈가 총액 100만 달러에 영입을 발표한 메이저리그 올스타 출신 우완 투수는 누구일까요?",
       "answer": "마이클 로렌젠",
-      "note": "교차 확인: bnt뉴스(12/26 00:01)·위키트리(12/26 00:36)·비건뉴스(12/26 08:11). 문제 문장은 기사 요약 기준",
+      "note": "교차 확인: bnt뉴스(12/26 00:01)·위키트리(12/26 00:36)·비건뉴스(12/26 08:11)·싱크스토리(12/26 05:35). 문제 문장은 기사 요약 기준",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1186464",
-      "updated": "12/26 10시",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
@@ -71,19 +71,19 @@
       "note": "매체끼리 정답이 달라 비워 뒀어요 (bnt뉴스·위키트리 '오전 6시 ~ 오전 10시', 비건뉴스 '오전 7시 ~ 오전 11시', 12/26)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.shinhan.com",
-      "updated": "12/26 10시",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     },
     {
       "id": "shinhan-2026-12-26-3",
       "appName": "신한 쏠",
       "title": "슈퍼SOL 출석퀴즈 (OX)",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘 자 출처가 위키트리 1곳뿐이라 비워 뒀어요",
+      "question": "'오늘의 Mini 게임'에서 할 수 있는 게임이 아닌 것은?",
+      "answer": "과일 스매시",
+      "note": "교차 확인: 위키트리(12/26 08:34)·비건뉴스(12/26 12:06)",
       "package": "com.shinhan.sbanking",
-      "url": "https://www.shinhan.com",
-      "updated": "12/26 10시",
+      "url": "https://www.wikitree.co.kr/articles/1186488",
+      "updated": "12/26 18시",
       "date": "2026-12-26"
     }
   ],
