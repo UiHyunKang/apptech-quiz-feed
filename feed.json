@@ -1,17 +1,29 @@
 {
   "date": "2026-12-27",
-  "updated": "12/27 10시",
+  "updated": "12/27 18시",
   "items": [
     {
-      "id": "cashwalk-2026-12-27",
+      "id": "cashwalk-2026-12-27-1",
       "appName": "캐시워크",
-      "title": "돈버는퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(2026-12-27) 자 기사는 CBC뉴스(12/27 09:10) 1곳뿐이고 문제별 정답 대응도 불분명해 비워 뒀어요",
+      "title": "돈버는퀴즈 (소이비랩 저당두유)",
+      "question": "키토선생 소이비랩 저당두유(1팩 437원 특가) 광고 문구 빈칸 'OOO OOO'에 들어갈 말은? (초성 ㄱㄱㅎㄷㅋㅎ)",
+      "answer": "건강한달콤함",
+      "note": "교차 확인: bnt뉴스(12/27 11:00)·위키트리(12/27 11:34)·비건뉴스(12/27 14:03)",
       "package": "com.cashwalk.cashwalk",
-      "url": "https://cashwalk.com",
-      "updated": "12/27 10시",
+      "url": "https://www.wikitree.co.kr/articles/1186686",
+      "updated": "12/27 18시",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "cashwalk-2026-12-27-2",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (올앳미 비타콜라겐)",
+      "question": "315달톤 초저분자 콜라겐 펩타이드·비타민C 함유 올앳미 비타콜라겐 초특가 가격 OO,OOO원의 빈칸은?",
+      "answer": "15900",
+      "note": "교차 확인: 아주경제(12/27 14:05)·비건뉴스(12/27 15:12)",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.ajunews.com/view/20261227140401745",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -23,7 +35,7 @@
       "note": "오늘(2026-12-27) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 27일 기사는 이전 연도 기사였어요)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -35,7 +47,7 @@
       "note": "오늘(2026-12-27) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 27일 기사는 이전 연도 기사였어요)",
       "package": "com.kakaopay.app",
       "url": "https://www.kakaopay.com",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -47,7 +59,7 @@
       "note": "오늘(2026-12-27) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 27일 기사는 이전 연도 기사였어요)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -59,7 +71,7 @@
       "note": "교차 확인: bnt뉴스(12/27 00:00)·위키트리(12/27 00:36)·비건뉴스(12/27 08:06). 문제 문장은 bnt뉴스 기준",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1186620",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -71,7 +83,7 @@
       "note": "교차 확인: bnt뉴스(12/27 00:00)·위키트리(12/27 00:36)·비건뉴스(12/27 08:06)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.vegannews.co.kr/news/article.html?no=431242",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     },
     {
@@ -83,7 +95,7 @@
       "note": "교차 확인: 위키트리(12/27 08:33)·비건뉴스(12/27 10:04)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1186664",
-      "updated": "12/27 10시",
+      "updated": "12/27 18시",
       "date": "2026-12-27"
     }
   ],
