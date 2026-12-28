@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "12/28 10시",
+  "updated": "12/28 18시",
   "items": [
     {
       "id": "cashwalk-2026-12-28-1",
@@ -11,7 +11,7 @@
       "note": "교차 확인: 위키트리(12/28 10:15)·bnt뉴스(12/28 10:00, 정답 목록 '90, 야채, 핵심, 원료'). 문제 문장은 위키트리 기준",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.wikitree.co.kr/articles/1186875",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -23,7 +23,7 @@
       "note": "교차 확인: 위키트리(12/28 10:15)·bnt뉴스(12/28 10:00, 정답 목록 '90, 야채, 핵심, 원료'). 문제 문장은 위키트리 기준",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.wikitree.co.kr/articles/1186875",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -35,7 +35,55 @@
       "note": "교차 확인: 아주경제(12/28 06:17)·bnt뉴스(12/28 10:00, '금융인증서 혜택라운지 연말연시 감사이벤트'). 문제 문장은 아주경제 기준",
       "package": "com.cashwalk.cashwalk",
       "url": "https://www.ajunews.com/view/20261228061708454",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "cashwalk-2026-12-28-4",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (멜라듀스 기미크림)",
+      "question": "'멜라듀스 크림으로 피부 OO 케어까지 함께 미백 관리를 끝까지 케어해보세요'의 빈칸은? (초성 ㅈㅂ)",
+      "answer": "장벽",
+      "note": "교차 확인: 게임톡(12/28 11:13)·톱스타뉴스(12/28 12:00)·비건뉴스(12/28 13:13). 문제 문장은 게임톡 기준",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114335",
+      "updated": "12/28 18시",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "cashwalk-2026-12-28-5",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (메트로시티 홀리데이 페스타)",
+      "question": "메트로시티 홀리데이 페스타(12/25~31 매일 오전 11시 선착순) 쿠폰의 최대 할인율(%)은? (기사 요약 기준)",
+      "answer": "30",
+      "note": "교차 확인: 톱스타뉴스(12/28 12:00)·비건뉴스(12/28 13:13)",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311763",
+      "updated": "12/28 18시",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "cashwalk-2026-12-28-6",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (원씽 호호바오일)",
+      "question": "'보습/OO을 주어 피부를 매끈하게 만들어줍니다'의 빈칸은? (초성 ㅇㅇ)",
+      "answer": "영양",
+      "note": "교차 확인: 게임톡(12/28 12:02)·비건뉴스(12/28 14:11). 문제 문장은 게임톡 기준",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114334",
+      "updated": "12/28 18시",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "cashwalk-2026-12-28-7",
+      "appName": "캐시워크",
+      "title": "돈버는퀴즈 (일양약품 바나바리프)",
+      "question": "'캐시딜에서 일양약품 바나바리프를 단 하루! 단 OOOO개만 선착순 한정으로 특가를 진행합니다'의 빈칸은?",
+      "answer": "1000",
+      "note": "교차 확인: 게임톡(12/28 14:02)·비건뉴스(12/28 14:11). 문제 문장은 게임톡 기준",
+      "package": "com.cashwalk.cashwalk",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114341",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -44,22 +92,22 @@
       "title": "행운퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(2026-12-28) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 28일 기사는 이전 연도 기사였어요)",
+      "note": "오늘(2026-12-28) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (12/28 18시 재확인)",
       "package": "viva.republica.toss",
       "url": "https://toss.im",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
       "id": "kakaopay-2026-12-28",
       "appName": "카카오페이",
       "title": "퀴즈타임",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(2026-12-28) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 28일 기사는 이전 연도 기사였어요)",
+      "question": "'올해도 이제 끝! 연말정산 준비는 OOOO기부로! 10만원 기부 시 전액 세액공제!'의 빈칸은?",
+      "answer": "고향사랑",
+      "note": "교차 확인: 위키트리(12/28 11:05)·게임톡(12/28 11:41)·비건뉴스(12/28 13:13). 문제 문장은 게임톡 기준",
       "package": "com.kakaopay.app",
-      "url": "https://www.kakaopay.com",
-      "updated": "12/28 10시",
+      "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114339",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -68,10 +116,10 @@
       "title": "오퀴즈",
       "question": "오늘 정답을 아직 확인하지 못했어요",
       "answer": "",
-      "note": "오늘(2026-12-28) 자 기사를 2곳 이상 찾지 못해 비워 뒀어요 (검색된 28일 기사는 이전 연도 기사였어요)",
+      "note": "오늘(2026-12-28) 자 오퀴즈 정답은 bnt뉴스 1곳(문제 전문 없음)에서만 확인돼 비워 뒀어요 (12/28 18시 재확인)",
       "package": "com.skmc.okcashbag.home_google",
       "url": "https://www.okcashbag.com",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -83,7 +131,7 @@
       "note": "교차 확인: bnt뉴스(12/28 00:00)·위키트리(12/28 00:55)·비건뉴스(12/28 08:10)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.wikitree.co.kr/articles/1186794",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
@@ -95,19 +143,19 @@
       "note": "교차 확인: 위키트리(12/28 00:55)·비건뉴스(12/28 08:10)·bnt뉴스(12/28 00:00, 정답만)",
       "package": "com.shinhan.sbanking",
       "url": "https://www.vegannews.co.kr/news/article.html?no=431997",
-      "updated": "12/28 10시",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     },
     {
       "id": "shinhan-2026-12-28-3",
       "appName": "신한 쏠",
       "title": "슈퍼SOL 출석퀴즈",
-      "question": "오늘 정답을 아직 확인하지 못했어요",
-      "answer": "",
-      "note": "오늘(2026-12-28) 자 출석퀴즈 정답은 비건뉴스 1곳에서만 확인돼 비워 뒀어요",
+      "question": "신한 SOL페이 쇼핑혜택을 통해 네이버스토어에서 결제하면 받을 수 있는 추가 혜택은? (기사 요약 기준)",
+      "answer": "결제금액의 1% 포인트 적립",
+      "note": "교차 확인: 비건뉴스(12/28 08:10)·위키트리(12/28 10:40)",
       "package": "com.shinhan.sbanking",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=431997",
-      "updated": "12/28 10시",
+      "url": "https://www.wikitree.co.kr/articles/1186882",
+      "updated": "12/28 18시",
       "date": "2026-12-28"
     }
   ],
